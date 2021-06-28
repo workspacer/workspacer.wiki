@@ -1,0 +1,1 @@
+Welcome to the workspacer wiki! Here you can find additional guides, tips & tricks and configurations to help you enhance your experience with workspacer.
