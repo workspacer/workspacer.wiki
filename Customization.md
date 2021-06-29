@@ -1,5 +1,5 @@
 - [Basic configuration](#Basic-Configuration)
-- [Configuration files made by workspacer users](#Examples-of-configuration-files-made-by-workspacer-users)
+- [Configuration files made by workspacer users](#Configuration-files-made-by-workspacer-users)
 
 ## Basic Configuration
 
